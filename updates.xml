@@ -1,0 +1,6 @@
+xml version='1.0' encoding='UTF-8'
+gupdate xmlns='httpwww.google.comupdate2response' protocol='2.0'
+  app appid='YOUR_EXTENSION_ID_32_CHARACTERS'
+    updatecheck codebase='FULL_RAW_URL_TO_YOUR_CRX_FILE' version='CURRENT_VERSION_OF_EXTENSION' 
+  app
+gupdate
